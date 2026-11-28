@@ -45,19 +45,11 @@ SUMMARY:くもり一時雪 2℃/-3℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jma-weather-ical-wakkanai-20261128
-DESCRIPTION:天気はくもり 所により 夜遅く 雪\n降水確率は30%
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:くもり 所により 夜遅く 雪
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-wakkanai-20261129
-DESCRIPTION:天気は雪 で ふぶく 昼過ぎ から くもり\n降水確率は50%
+DESCRIPTION:天気は雪 で ふぶく 夕方 から くもり 所により 明け方 から 夕方 雷 を伴う\n降水確率は60%
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:雪 で ふぶく 昼過ぎ から くもり
+SUMMARY:雪 で ふぶく 夕方 から くもり 所により 明け方 から 夕方 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
