@@ -46,7 +46,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-abashiri-20261129
-DESCRIPTION:天気はくもり 朝 から 昼過ぎ 雪 で ふぶく\n降水確率は50%
+DESCRIPTION:天気はくもり 朝 から 昼過ぎ 雪 で ふぶく\n降水確率は40%
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:くもり 朝 から 昼過ぎ 雪 で ふぶく
