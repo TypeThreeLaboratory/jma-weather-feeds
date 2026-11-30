@@ -6,18 +6,18 @@ X-WR-CALNAME:週間天気予報 盛岡
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-morioka-20261201
-DESCRIPTION:天気は雨 昼過ぎ から くもり 後 晴れ 所により 昼前 まで 雷 を伴う\n降水確率は70%
+DESCRIPTION:天気はくもり 朝 から 昼前 雨 後 晴れ 所により 昼過ぎ まで 雷 を伴う\n降水確率は70%
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:雨 昼過ぎ から くもり 後 晴れ 所により 昼前 まで 雷 を伴う
+SUMMARY:くもり 朝 から 昼前 雨 後 晴れ 所により 昼過ぎ まで 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-morioka-20261202
-DESCRIPTION:天気は晴れ 時々 くもり\n降水確率は10%\n最高気温は9℃\n最低気温は1℃
+DESCRIPTION:天気は晴れ 夜 くもり\n降水確率は10%\n最高気温は9℃\n最低気温は1℃
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:晴れ 時々 くもり 9℃/1℃
+SUMMARY:晴れ 夜 くもり 9℃/1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -58,14 +58,6 @@ DESCRIPTION:天気はくもり一時雨\n降水確率は50%\n最高気温は5℃
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:くもり一時雨 5℃/3℃
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jma-weather-ical-morioka-20261130
-DESCRIPTION:天気はくもり 所により 雨\n降水確率は40%
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:くもり 所により 雨
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VTIMEZONE
