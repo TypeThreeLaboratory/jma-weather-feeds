@@ -6,23 +6,23 @@ X-WR-CALNAME:週間天気予報 旭川
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-asahikawa-20261201
-DESCRIPTION:天気は雨 昼過ぎ から 雪 所により 夕方 まで 雷 を伴う\n降水確率は90%\n最高気温は7℃\n最低気温は-1℃
+DESCRIPTION:天気は雨 昼過ぎ から 雪 所により 夕方 まで 雷 を伴う\n降水確率は90%
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:雨 昼過ぎ から 雪 所により 夕方 まで 雷 を伴う 7℃/-1℃
+SUMMARY:雨 昼過ぎ から 雪 所により 夕方 まで 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-asahikawa-20261202
-DESCRIPTION:天気はくもり一時雪\n降水確率は50%\n最高気温は2℃\n最低気温は-2℃
+DESCRIPTION:天気はくもり\n降水確率は30%\n最高気温は2℃\n最低気温は-2℃
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:くもり一時雪 2℃/-2℃
+SUMMARY:くもり 2℃/-2℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-asahikawa-20261203
-DESCRIPTION:天気はくもり一時雪\n降水確率は60%\n最高気温は2℃\n最低気温は-3℃
+DESCRIPTION:天気はくもり一時雪\n降水確率は70%\n最高気温は2℃\n最低気温は-3℃
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:くもり一時雪 2℃/-3℃
@@ -30,26 +30,34 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-asahikawa-20261204
-DESCRIPTION:天気はくもり一時雪\n降水確率は50%\n最高気温は0℃\n最低気温は-4℃
+DESCRIPTION:天気はくもり一時雪\n降水確率は50%\n最高気温は-1℃\n最低気温は-4℃
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:くもり一時雪 0℃/-4℃
+SUMMARY:くもり一時雪 -1℃/-4℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-asahikawa-20261205
-DESCRIPTION:天気はくもり一時雪\n降水確率は60%\n最高気温は2℃\n最低気温は-5℃
+DESCRIPTION:天気はくもり一時雪\n降水確率は60%\n最高気温は3℃\n最低気温は-4℃
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:くもり一時雪 2℃/-5℃
+SUMMARY:くもり一時雪 3℃/-4℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-asahikawa-20261206
-DESCRIPTION:天気はくもり一時雪\n降水確率は50%\n最高気温は-1℃\n最低気温は-6℃
+DESCRIPTION:天気はくもり一時雪\n降水確率は50%\n最高気温は1℃\n最低気温は-5℃
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:くもり一時雪 -1℃/-6℃
+SUMMARY:くもり一時雪 1℃/-5℃
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jma-weather-ical-asahikawa-20261207
+DESCRIPTION:天気はくもり\n降水確率は40%\n最高気温は-1℃\n最低気温は-8℃
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:くもり -1℃/-8℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
