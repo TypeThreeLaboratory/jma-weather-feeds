@@ -5,27 +5,19 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:週間天気予報 秋田
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:jma-weather-ical-akita-20261204
-DESCRIPTION:天気はくもり 所により 夜遅く 雨 で 雷を伴う\n降水確率は40%
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:くもり 所により 夜遅く 雨 で 雷を伴う
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-akita-20261205
-DESCRIPTION:天気は晴れ 時々 くもり 未明 雨 所により 明け方 まで 雷 を伴う\n降水確率は70%
+DESCRIPTION:天気は晴れ 朝晩 くもり 所により 明け方 雨\n降水確率は10%
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:晴れ 時々 くもり 未明 雨 所により 明け方 まで 雷 を伴う
+SUMMARY:晴れ 朝晩 くもり 所により 明け方 雨
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-akita-20261206
-DESCRIPTION:天気はくもり 一時 雨\n降水確率は50%\n最高気温は11℃\n最低気温は4℃
+DESCRIPTION:天気はくもり 昼前 から 時々 晴れ 所により 朝 まで 雨\n降水確率は50%\n最高気温は11℃\n最低気温は4℃
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:くもり 一時 雨 11℃/4℃
+SUMMARY:くもり 昼前 から 時々 晴れ 所により 朝 まで 雨 11℃/4℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

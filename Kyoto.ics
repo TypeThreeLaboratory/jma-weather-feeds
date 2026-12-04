@@ -5,27 +5,19 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:週間天気予報 京都
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:jma-weather-ical-kyoto-20261204
-DESCRIPTION:天気は晴れ\n降水確率は0%
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:晴れ
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-kyoto-20261205
-DESCRIPTION:天気は晴れ 夕方 から くもり 所により 夜 雨\n降水確率は20%
+DESCRIPTION:天気は晴れ 夕方 から くもり 所により 夜遅く 雨\n降水確率は40%
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:晴れ 夕方 から くもり 所により 夜 雨
+SUMMARY:晴れ 夕方 から くもり 所により 夜遅く 雨
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-kyoto-20261206
-DESCRIPTION:天気は雨 時々 くもり\n降水確率は90%\n最高気温は20℃\n最低気温は13℃
+DESCRIPTION:天気は雨 時々 くもり 所により 明け方 から 雷 を伴う\n降水確率は90%\n最高気温は20℃\n最低気温は13℃
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:雨 時々 くもり 20℃/13℃
+SUMMARY:雨 時々 くもり 所により 明け方 から 雷 を伴う 20℃/13℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
