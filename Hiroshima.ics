@@ -6,18 +6,18 @@ X-WR-CALNAME:週間天気予報 広島
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-hiroshima-20261206
-DESCRIPTION:天気は雨 昼過ぎ まで 時々 くもり 所により 明け方 から 昼前 雷を伴い 激しく 降る\n降水確率は80%
+DESCRIPTION:天気は雨 昼過ぎ から 時々 くもり 所により 昼前 まで 雷を伴い 激しく 降る\n降水確率は90%
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:雨 昼過ぎ まで 時々 くもり 所により 明け方 から 昼前 雷を伴い 激しく 降る
+SUMMARY:雨 昼過ぎ から 時々 くもり 所により 昼前 まで 雷を伴い 激しく 降る
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-hiroshima-20261207
-DESCRIPTION:天気はくもり 時々 雨\n降水確率は80%\n最高気温は20℃\n最低気温は16℃
+DESCRIPTION:天気は雨 時々 くもり 所により 夜遅く 雷を伴い 激しく 降る\n降水確率は80%\n最高気温は20℃\n最低気温は16℃
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:くもり 時々 雨 20℃/16℃
+SUMMARY:雨 時々 くもり 所により 夜遅く 雷を伴い 激しく 降る 20℃/16℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

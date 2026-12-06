@@ -6,7 +6,7 @@ X-WR-CALNAME:週間天気予報 福島
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-fukushima-20261206
-DESCRIPTION:天気は雨 昼過ぎ から くもり\n降水確率は70%
+DESCRIPTION:天気は雨 昼過ぎ から くもり\n降水確率は80%
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:雨 昼過ぎ から くもり
@@ -14,10 +14,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-fukushima-20261207
-DESCRIPTION:天気はくもり 時々 雨\n降水確率は90%\n最高気温は11℃\n最低気温は8℃
+DESCRIPTION:天気はくもり 夕方 から 雨\n降水確率は90%\n最高気温は11℃\n最低気温は8℃
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:くもり 時々 雨 11℃/8℃
+SUMMARY:くもり 夕方 から 雨 11℃/8℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
