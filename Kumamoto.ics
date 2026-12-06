@@ -5,27 +5,19 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:週間天気予報 熊本
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:jma-weather-ical-kumamoto-20261206
-DESCRIPTION:天気は雨 所により 雷を伴い 非常に 激しく 降る\n降水確率は90%
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:雨 所により 雷を伴い 非常に 激しく 降る
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-kumamoto-20261207
-DESCRIPTION:天気は雨 所により 昼過ぎ から 夜のはじめ頃 雷を伴い 激しく 降る\n降水確率は80%
+DESCRIPTION:天気は雨 朝 から 昼前 くもり 所により 昼過ぎ から 夜のはじめ頃 雷を伴い 激しく 降る\n降水確率は90%
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:雨 所により 昼過ぎ から 夜のはじめ頃 雷を伴い 激しく 降る
+SUMMARY:雨 朝 から 昼前 くもり 所により 昼過ぎ から 夜のはじめ頃 雷を伴い 激しく 降る
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-kumamoto-20261208
-DESCRIPTION:天気はくもり 一時 雨\n降水確率は60%\n最高気温は21℃\n最低気温は15℃
+DESCRIPTION:天気はくもり 時々 雨 所により 明け方 まで 雷 を伴う\n降水確率は60%\n最高気温は21℃\n最低気温は15℃
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:くもり 一時 雨 21℃/15℃
+SUMMARY:くもり 時々 雨 所により 明け方 まで 雷 を伴う 21℃/15℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

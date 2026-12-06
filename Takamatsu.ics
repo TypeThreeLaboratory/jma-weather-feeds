@@ -5,27 +5,19 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:週間天気予報 高松
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:jma-weather-ical-takamatsu-20261206
-DESCRIPTION:天気は雨 所により 雷 を伴う\n降水確率は80%
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:雨 所により 雷 を伴う
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-takamatsu-20261207
-DESCRIPTION:天気はくもり 朝晩 雨 所により 雷 を伴う\n降水確率は70%
+DESCRIPTION:天気はくもり 夜 雨 所により 雷 を伴う\n降水確率は70%
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:くもり 朝晩 雨 所により 雷 を伴う
+SUMMARY:くもり 夜 雨 所により 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-takamatsu-20261208
-DESCRIPTION:天気はくもり 一時 雨\n降水確率は70%\n最高気温は17℃\n最低気温は12℃
+DESCRIPTION:天気はくもり 時々 雨 所により 明け方 まで 雷 を伴う\n降水確率は70%\n最高気温は17℃\n最低気温は12℃
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:くもり 一時 雨 17℃/12℃
+SUMMARY:くもり 時々 雨 所により 明け方 まで 雷 を伴う 17℃/12℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -5,27 +5,19 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:週間天気予報 石垣島
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:jma-weather-ical-ishigakijima-20261206
-DESCRIPTION:天気は晴れ 夜のはじめ頃 くもり\n降水確率は10%
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:晴れ 夜のはじめ頃 くもり
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-ishigakijima-20261207
-DESCRIPTION:天気は晴れ 昼前 まで 時々 くもり\n降水確率は10%
+DESCRIPTION:天気は晴れ 朝晩 くもり 所により 朝 まで 雨\n降水確率は20%
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:晴れ 昼前 まで 時々 くもり
+SUMMARY:晴れ 朝晩 くもり 所により 朝 まで 雨
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-ishigakijima-20261208
-DESCRIPTION:天気は晴れ 後 くもり\n降水確率は20%\n最高気温は28℃\n最低気温は24℃
+DESCRIPTION:天気は晴れ 時々 くもり\n降水確率は20%\n最高気温は28℃\n最低気温は24℃
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:晴れ 後 くもり 28℃/24℃
+SUMMARY:晴れ 時々 くもり 28℃/24℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

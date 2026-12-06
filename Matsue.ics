@@ -5,27 +5,19 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:週間天気予報 松江
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:jma-weather-ical-matsue-20261206
-DESCRIPTION:天気はくもり 夜 雨 所により 雷 を伴う\n降水確率は80%
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:くもり 夜 雨 所により 雷 を伴う
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-matsue-20261207
-DESCRIPTION:天気はくもり 時々 雨 所により 夜遅く 雷を伴い 激しく 降る\n降水確率は80%
+DESCRIPTION:天気は雨 朝 から 昼過ぎ くもり 所により 夜 雷を伴い 激しく 降る\n降水確率は90%
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:くもり 時々 雨 所により 夜遅く 雷を伴い 激しく 降る
+SUMMARY:雨 朝 から 昼過ぎ くもり 所により 夜 雷を伴い 激しく 降る
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-matsue-20261208
-DESCRIPTION:天気はくもり 時々 雨\n降水確率は70%\n最高気温は16℃\n最低気温は11℃
+DESCRIPTION:天気は雨 昼前 から 時々 くもり 所により 明け方 まで 雷を伴い 激しく 降る\n降水確率は80%\n最高気温は16℃\n最低気温は11℃
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:くもり 時々 雨 16℃/11℃
+SUMMARY:雨 昼前 から 時々 くもり 所により 明け方 まで 雷を伴い 激しく 降る 16℃/11℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
