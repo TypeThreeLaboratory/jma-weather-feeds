@@ -5,27 +5,19 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:週間天気予報 旭川
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:jma-weather-ical-asahikawa-20261207
-DESCRIPTION:天気は晴れ 昼過ぎ から くもり 所により 夜遅く 雪\n降水確率は20%
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:晴れ 昼過ぎ から くもり 所により 夜遅く 雪
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-asahikawa-20261208
-DESCRIPTION:天気はくもり 所により 雪\n降水確率は30%
+DESCRIPTION:天気はくもり 明け方 まで 雪\n降水確率は30%
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:くもり 所により 雪
+SUMMARY:くもり 明け方 まで 雪
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-asahikawa-20261209
-DESCRIPTION:天気はくもり 一時 雪\n降水確率は60%\n最高気温は-1℃\n最低気温は-7℃
+DESCRIPTION:天気はくもり 昼前 から 昼過ぎ 雪\n降水確率は60%\n最高気温は-1℃\n最低気温は-7℃
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:くもり 一時 雪 -1℃/-7℃
+SUMMARY:くもり 昼前 から 昼過ぎ 雪 -1℃/-7℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

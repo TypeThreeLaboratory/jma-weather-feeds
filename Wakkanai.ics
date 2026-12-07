@@ -5,27 +5,19 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:週間天気予報 稚内
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:jma-weather-ical-wakkanai-20261207
-DESCRIPTION:天気はくもり 所により 夕方 まで 雪\n降水確率は10%
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:くもり 所により 夕方 まで 雪
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-wakkanai-20261208
-DESCRIPTION:天気はくもり 昼前 から 時々 雪 で ふぶく\n降水確率は50%
+DESCRIPTION:天気は雪 で ふぶく 時々 くもり\n降水確率は50%
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:くもり 昼前 から 時々 雪 で ふぶく
+SUMMARY:雪 で ふぶく 時々 くもり
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-wakkanai-20261209
-DESCRIPTION:天気はくもり 時々 雪\n降水確率は60%\n最高気温は-1℃\n最低気温は-5℃
+DESCRIPTION:天気はくもり 朝晩 雪 で ふぶく\n降水確率は60%\n最高気温は-1℃\n最低気温は-5℃
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:くもり 時々 雪 -1℃/-5℃
+SUMMARY:くもり 朝晩 雪 で ふぶく -1℃/-5℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

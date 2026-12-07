@@ -5,27 +5,19 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:週間天気予報 佐賀
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:jma-weather-ical-saga-20261207
-DESCRIPTION:天気はくもり 昼過ぎ から 雨 所により 昼過ぎ から 夜のはじめ頃 雷を伴い 激しく 降る\n降水確率は80%
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:くもり 昼過ぎ から 雨 所により 昼過ぎ から 夜のはじめ頃 雷を伴い 激しく 降る
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-saga-20261208
-DESCRIPTION:天気はくもり 時々 雨 所により 未明 雷 を伴う\n降水確率は50%
+DESCRIPTION:天気はくもり 昼過ぎ から 夕方 雨\n降水確率は50%
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:くもり 時々 雨 所により 未明 雷 を伴う
+SUMMARY:くもり 昼過ぎ から 夕方 雨
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-saga-20261209
-DESCRIPTION:天気はくもり 一時 雨\n降水確率は50%\n最高気温は17℃\n最低気温は12℃
+DESCRIPTION:天気はくもり 昼前 から 昼過ぎ 雨\n降水確率は50%\n最高気温は17℃\n最低気温は12℃
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:くもり 一時 雨 17℃/12℃
+SUMMARY:くもり 昼前 から 昼過ぎ 雨 17℃/12℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

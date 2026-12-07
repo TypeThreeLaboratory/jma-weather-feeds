@@ -5,24 +5,16 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:週間天気予報 津
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:jma-weather-ical-tsu-20261207
-DESCRIPTION:天気はくもり 夜 雨 所により 夜遅く 雷 を伴う\n降水確率は80%
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:くもり 夜 雨 所により 夜遅く 雷 を伴う
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-tsu-20261208
-DESCRIPTION:天気は雨 昼前 から くもり 所により 朝 まで 雷 を伴う\n降水確率は80%
+DESCRIPTION:天気はくもり 明け方 まで 雨 所により 朝 まで 雷 を伴う\n降水確率は30%
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:雨 昼前 から くもり 所により 朝 まで 雷 を伴う
+SUMMARY:くもり 明け方 まで 雨 所により 朝 まで 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-tsu-20261209
-DESCRIPTION:天気はくもり\n降水確率は30%\n最高気温は16℃\n最低気温は12℃
+DESCRIPTION:天気はくもり\n降水確率は40%\n最高気温は16℃\n最低気温は12℃
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:くもり 16℃/12℃
