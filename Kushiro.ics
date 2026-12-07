@@ -6,58 +6,66 @@ X-WR-CALNAME:週間天気予報 釧路
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-kushiro-20261207
-DESCRIPTION:天気は晴れ 昼前 から くもり\n降水確率は10%
+DESCRIPTION:天気は晴れ 昼過ぎ から くもり\n降水確率は10%
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:晴れ 昼前 から くもり
+SUMMARY:晴れ 昼過ぎ から くもり
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-kushiro-20261208
-DESCRIPTION:天気は雪 昼過ぎ から くもり\n降水確率は60%\n最高気温は2℃\n最低気温は-5℃
+DESCRIPTION:天気は雪 昼過ぎ から くもり\n降水確率は60%
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:雪 昼過ぎ から くもり 2℃/-5℃
+SUMMARY:雪 昼過ぎ から くもり
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-kushiro-20261209
-DESCRIPTION:天気はくもり時々晴\n降水確率は30%\n最高気温は2℃\n最低気温は-6℃
+DESCRIPTION:天気はくもり 時々 晴れ\n降水確率は30%\n最高気温は2℃\n最低気温は-5℃
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:くもり時々晴 2℃/-6℃
+SUMMARY:くもり 時々 晴れ 2℃/-5℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-kushiro-20261210
-DESCRIPTION:天気はくもり時々晴\n降水確率は30%\n最高気温は-1℃\n最低気温は-9℃
+DESCRIPTION:天気は晴れ時々くもり\n降水確率は20%\n最高気温は-1℃\n最低気温は-9℃
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:くもり時々晴 -1℃/-9℃
+SUMMARY:晴れ時々くもり -1℃/-9℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-kushiro-20261211
-DESCRIPTION:天気はくもり時々晴\n降水確率は30%\n最高気温は1℃\n最低気温は-10℃
+DESCRIPTION:天気はくもり時々晴\n降水確率は30%\n最高気温は0℃\n最低気温は-11℃
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:くもり時々晴 1℃/-10℃
+SUMMARY:くもり時々晴 0℃/-11℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-kushiro-20261212
-DESCRIPTION:天気はくもり時々晴\n降水確率は30%\n最高気温は0℃\n最低気温は-10℃
+DESCRIPTION:天気はくもり時々晴\n降水確率は20%\n最高気温は1℃\n最低気温は-10℃
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:くもり時々晴 0℃/-10℃
+SUMMARY:くもり時々晴 1℃/-10℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-kushiro-20261213
-DESCRIPTION:天気はくもり時々晴\n降水確率は30%\n最高気温は1℃\n最低気温は-10℃
+DESCRIPTION:天気はくもり時々晴\n降水確率は30%\n最高気温は0℃\n最低気温は-10℃
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:くもり時々晴 1℃/-10℃
+SUMMARY:くもり時々晴 0℃/-10℃
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jma-weather-ical-kushiro-20261214
+DESCRIPTION:天気はくもり時々晴\n降水確率は30%\n最高気温は0℃\n最低気温は-9℃
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:くもり時々晴 0℃/-9℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VTIMEZONE
