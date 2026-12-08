@@ -5,27 +5,19 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:週間天気予報 那覇
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:jma-weather-ical-naha-20261208
-DESCRIPTION:天気はくもり 所により 夜 雨\n降水確率は10%
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:くもり 所により 夜 雨
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-naha-20261209
-DESCRIPTION:天気はくもり 昼過ぎ 一時 雨 所により 昼過ぎ から 雷 を伴う\n降水確率は50%
+DESCRIPTION:天気はくもり 昼過ぎ 一時 雨 所により 昼前 から 雷 を伴う\n降水確率は50%
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:くもり 昼過ぎ 一時 雨 所により 昼過ぎ から 雷 を伴う
+SUMMARY:くもり 昼過ぎ 一時 雨 所により 昼前 から 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-naha-20261210
-DESCRIPTION:天気はくもり 時々 雨\n降水確率は70%\n最高気温は24℃\n最低気温は20℃
+DESCRIPTION:天気はくもり 時々 雨 所により 雷 を伴う\n降水確率は70%\n最高気温は24℃\n最低気温は20℃
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:くもり 時々 雨 24℃/20℃
+SUMMARY:くもり 時々 雨 所により 雷 を伴う 24℃/20℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
