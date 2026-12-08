@@ -6,18 +6,18 @@ X-WR-CALNAME:週間天気予報 旭川
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-asahikawa-20261208
-DESCRIPTION:天気はくもり 明け方 まで 雪\n降水確率は30%
+DESCRIPTION:天気はくもり 所により 夜遅く 雪\n降水確率は10%
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:くもり 明け方 まで 雪
+SUMMARY:くもり 所により 夜遅く 雪
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-asahikawa-20261209
-DESCRIPTION:天気はくもり 昼前 から 昼過ぎ 雪\n降水確率は60%\n最高気温は-1℃\n最低気温は-7℃
+DESCRIPTION:天気はくもり 昼前 から 昼過ぎ 雪\n降水確率は30%
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:くもり 昼前 から 昼過ぎ 雪 -1℃/-7℃
+SUMMARY:くもり 昼前 から 昼過ぎ 雪
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -38,26 +38,34 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-asahikawa-20261212
-DESCRIPTION:天気はくもり一時雪\n降水確率は50%\n最高気温は-3℃\n最低気温は-10℃
+DESCRIPTION:天気はくもり一時雪\n降水確率は50%\n最高気温は-2℃\n最低気温は-10℃
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:くもり一時雪 -3℃/-10℃
+SUMMARY:くもり一時雪 -2℃/-10℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-asahikawa-20261213
-DESCRIPTION:天気はくもり\n降水確率は40%\n最高気温は-2℃\n最低気温は-10℃
+DESCRIPTION:天気はくもり一時雪\n降水確率は50%\n最高気温は-3℃\n最低気温は-9℃
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:くもり -2℃/-10℃
+SUMMARY:くもり一時雪 -3℃/-9℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-asahikawa-20261214
-DESCRIPTION:天気はくもり一時雪\n降水確率は60%\n最高気温は-3℃\n最低気温は-9℃
+DESCRIPTION:天気はくもり一時雪\n降水確率は60%\n最高気温は-5℃\n最低気温は-11℃
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:くもり一時雪 -3℃/-9℃
+SUMMARY:くもり一時雪 -5℃/-11℃
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jma-weather-ical-asahikawa-20261215
+DESCRIPTION:天気はくもり一時雪\n降水確率は50%\n最高気温は-4℃\n最低気温は-11℃
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:くもり一時雪 -4℃/-11℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VTIMEZONE
