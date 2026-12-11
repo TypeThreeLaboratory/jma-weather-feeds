@@ -6,26 +6,26 @@ X-WR-CALNAME:週間天気予報 稚内
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-wakkanai-20261211
-DESCRIPTION:天気はくもり 夜遅く 雪\n降水確率は30%
+DESCRIPTION:天気はくもり 夜遅く 雪 で ふぶく\n降水確率は30%
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:くもり 夜遅く 雪
+SUMMARY:くもり 夜遅く 雪 で ふぶく
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-wakkanai-20261212
-DESCRIPTION:天気はくもり 時々 雪 で ふぶく\n降水確率は60%\n最高気温は-2℃\n最低気温は-5℃
+DESCRIPTION:天気はくもり 時々 雪 で ふぶく\n降水確率は30%
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:くもり 時々 雪 で ふぶく -2℃/-5℃
+SUMMARY:くもり 時々 雪 で ふぶく
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-wakkanai-20261213
-DESCRIPTION:天気はくもり一時雪\n降水確率は50%\n最高気温は-4℃\n最低気温は-6℃
+DESCRIPTION:天気はくもり 一時 雪\n降水確率は60%\n最高気温は-4℃\n最低気温は-6℃
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:くもり一時雪 -4℃/-6℃
+SUMMARY:くもり 一時 雪 -4℃/-6℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -46,18 +46,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-wakkanai-20261216
-DESCRIPTION:天気はくもり一時雪か雨\n降水確率は50%\n最高気温は4℃\n最低気温は-2℃
+DESCRIPTION:天気はくもり一時雪か雨\n降水確率は50%\n最高気温は4℃\n最低気温は-1℃
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:くもり一時雪か雨 4℃/-2℃
+SUMMARY:くもり一時雪か雨 4℃/-1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-wakkanai-20261217
-DESCRIPTION:天気はくもり一時雨か雪\n降水確率は50%\n最高気温は6℃\n最低気温は0℃
+DESCRIPTION:天気はくもり一時雨か雪\n降水確率は50%\n最高気温は6℃\n最低気温は1℃
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:くもり一時雨か雪 6℃/0℃
+SUMMARY:くもり一時雨か雪 6℃/1℃
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jma-weather-ical-wakkanai-20261218
+DESCRIPTION:天気はくもり一時雪\n降水確率は50%\n最高気温は4℃\n最低気温は-3℃
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:くもり一時雪 4℃/-3℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VTIMEZONE
