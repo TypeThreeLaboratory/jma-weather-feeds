@@ -6,7 +6,7 @@ X-WR-CALNAME:週間天気予報 松山
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-matsuyama-20261217
-DESCRIPTION:天気は雨 昼前 から くもり 所により 昼前 まで 雷 を伴う\n降水確率は90%
+DESCRIPTION:天気は雨 昼前 から くもり 所により 昼前 まで 雷 を伴う\n降水確率は50%
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:雨 昼前 から くもり 所により 昼前 まで 雷 を伴う
@@ -14,10 +14,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-matsuyama-20261218
-DESCRIPTION:天気はくもり 時々 晴れ\n降水確率は10%\n最高気温は16℃\n最低気温は8℃
+DESCRIPTION:天気は晴れ 夕方 から くもり\n降水確率は10%\n最高気温は16℃\n最低気温は8℃
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:くもり 時々 晴れ 16℃/8℃
+SUMMARY:晴れ 夕方 から くもり 16℃/8℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
