@@ -5,27 +5,19 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:週間天気予報 青森
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:jma-weather-ical-aomori-20261217
-DESCRIPTION:天気は雨 所により 夜遅く 雷 を伴う\n降水確率は80%
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:雨 所により 夜遅く 雷 を伴う
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-aomori-20261218
-DESCRIPTION:天気は雨 夕方 から 雪 で ふぶく 所により 昼前 まで 雷 を伴う\n降水確率は90%
+DESCRIPTION:天気は雪か雨 所により 昼前 まで 雷 を伴う\n降水確率は90%
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:雨 夕方 から 雪 で ふぶく 所により 昼前 まで 雷 を伴う
+SUMMARY:雪か雨 所により 昼前 まで 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-aomori-20261219
-DESCRIPTION:天気はくもり 時々 雪 で ふぶく\n降水確率は80%\n最高気温は3℃\n最低気温は-2℃
+DESCRIPTION:天気はくもり 朝晩 雪 で ふぶく\n降水確率は80%\n最高気温は3℃\n最低気温は-2℃
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:くもり 時々 雪 で ふぶく 3℃/-2℃
+SUMMARY:くもり 朝晩 雪 で ふぶく 3℃/-2℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
