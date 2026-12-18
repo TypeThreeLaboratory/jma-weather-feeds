@@ -5,14 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:週間天気予報 函館
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:jma-weather-ical-hakodate-20261218
-DESCRIPTION:天気はくもり 所により 夜 雪\n降水確率は30%
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:くもり 所により 夜 雪
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-hakodate-20261219
 DESCRIPTION:天気はくもり 時々 雪 で ふぶく\n降水確率は40%
 DTSTART;VALUE=DATE:20261219
@@ -22,10 +14,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-hakodate-20261220
-DESCRIPTION:天気はくもり 後 晴れ\n降水確率は40%\n最高気温は-1℃\n最低気温は-7℃
+DESCRIPTION:天気はくもり 昼過ぎ から 時々 晴れ 所により 昼前 まで 雪\n降水確率は40%\n最高気温は-1℃\n最低気温は-7℃
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:くもり 後 晴れ -1℃/-7℃
+SUMMARY:くもり 昼過ぎ から 時々 晴れ 所により 昼前 まで 雪 -1℃/-7℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
