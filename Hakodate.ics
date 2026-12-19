@@ -6,10 +6,10 @@ X-WR-CALNAME:週間天気予報 函館
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-hakodate-20261219
-DESCRIPTION:天気はくもり 時々 雪 で ふぶく\n降水確率は40%
+DESCRIPTION:天気はくもり 夜のはじめ頃 雪 で ふぶく\n降水確率は40%
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:くもり 時々 雪 で ふぶく
+SUMMARY:くもり 夜のはじめ頃 雪 で ふぶく
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
