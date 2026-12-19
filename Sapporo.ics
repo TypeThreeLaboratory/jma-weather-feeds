@@ -6,18 +6,18 @@ X-WR-CALNAME:週間天気予報 札幌
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-sapporo-20261220
-DESCRIPTION:天気はくもり 昼過ぎ まで 時々 雪 で ふぶく\n降水確率は40%
+DESCRIPTION:天気はくもり 朝 から 昼前 雪 で ふぶく\n降水確率は50%
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:くもり 昼過ぎ まで 時々 雪 で ふぶく
+SUMMARY:くもり 朝 から 昼前 雪 で ふぶく
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-sapporo-20261221
-DESCRIPTION:天気はくもり 時々 晴れ\n降水確率は40%\n最高気温は-1℃\n最低気温は-7℃
+DESCRIPTION:天気はくもり 所により 雪\n降水確率は40%\n最高気温は-1℃\n最低気温は-7℃
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:くもり 時々 晴れ -1℃/-7℃
+SUMMARY:くもり 所により 雪 -1℃/-7℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
