@@ -6,10 +6,10 @@ X-WR-CALNAME:週間天気予報 鳥取
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-tottori-20261221
-DESCRIPTION:天気は雨 昼前 から くもり 後 晴れ 所により 夜 雷\n降水確率は50%
+DESCRIPTION:天気は晴れ 時々 くもり 所により 朝晩 雨 で 雷を伴う\n降水確率は40%
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:雨 昼前 から くもり 後 晴れ 所により 夜 雷
+SUMMARY:晴れ 時々 くもり 所により 朝晩 雨 で 雷を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
