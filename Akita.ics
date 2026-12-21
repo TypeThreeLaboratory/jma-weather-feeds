@@ -6,58 +6,66 @@ X-WR-CALNAME:週間天気予報 秋田
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-akita-20261221
-DESCRIPTION:天気はくもり 秋田中央地域 では 昼前 まで 霧\n降水確率は10%
+DESCRIPTION:天気はくもり\n降水確率は10%
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:くもり 秋田中央地域 では 昼前 まで 霧
+SUMMARY:くもり
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-akita-20261222
-DESCRIPTION:天気はくもり 昼過ぎ 一時 雨か雪\n降水確率は60%\n最高気温は6℃\n最低気温は-1℃
+DESCRIPTION:天気はくもり 昼過ぎ 一時 雨か雪\n降水確率は60%
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:くもり 昼過ぎ 一時 雨か雪 6℃/-1℃
+SUMMARY:くもり 昼過ぎ 一時 雨か雪
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-akita-20261223
-DESCRIPTION:天気はくもり一時雨か雪\n降水確率は60%\n最高気温は8℃\n最低気温は2℃
+DESCRIPTION:天気はくもり 一時 雨か雪\n降水確率は60%\n最高気温は9℃\n最低気温は1℃
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:くもり一時雨か雪 8℃/2℃
+SUMMARY:くもり 一時 雨か雪 9℃/1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-akita-20261224
-DESCRIPTION:天気はくもり一時雨\n降水確率は60%\n最高気温は11℃\n最低気温は2℃
+DESCRIPTION:天気はくもり一時雨か雪\n降水確率は70%\n最高気温は10℃\n最低気温は1℃
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:くもり一時雨 11℃/2℃
+SUMMARY:くもり一時雨か雪 10℃/1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-akita-20261225
-DESCRIPTION:天気はくもり一時雨か雪\n降水確率は60%\n最高気温は6℃\n最低気温は1℃
+DESCRIPTION:天気はくもり一時雨か雪\n降水確率は60%\n最高気温は5℃\n最低気温は1℃
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:くもり一時雨か雪 6℃/1℃
+SUMMARY:くもり一時雨か雪 5℃/1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-akita-20261226
-DESCRIPTION:天気はくもり時々雪\n降水確率は70%\n最高気温は4℃\n最低気温は0℃
+DESCRIPTION:天気はくもり時々雪\n降水確率は70%\n最高気温は4℃\n最低気温は-1℃
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:くもり時々雪 4℃/0℃
+SUMMARY:くもり時々雪 4℃/-1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-akita-20261227
-DESCRIPTION:天気はくもり一時雪\n降水確率は60%\n最高気温は3℃\n最低気温は-1℃
+DESCRIPTION:天気はくもり時々雪\n降水確率は70%\n最高気温は2℃\n最低気温は-2℃
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:くもり一時雪 3℃/-1℃
+SUMMARY:くもり時々雪 2℃/-2℃
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jma-weather-ical-akita-20261228
+DESCRIPTION:天気はくもり一時雪\n降水確率は60%\n最高気温は3℃\n最低気温は-2℃
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:くもり一時雪 3℃/-2℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VTIMEZONE
