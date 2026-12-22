@@ -14,18 +14,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-niigata-20261223
-DESCRIPTION:天気はくもり 朝 晴れ 所により 夕方 まで 雨 で 雷を伴う\n降水確率は30%
+DESCRIPTION:天気はくもり 所により 夕方 まで 雨 で 雷を伴う\n降水確率は30%
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:くもり 朝 晴れ 所により 夕方 まで 雨 で 雷を伴う
+SUMMARY:くもり 所により 夕方 まで 雨 で 雷を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-niigata-20261224
-DESCRIPTION:天気はくもり 一時 雨\n降水確率は50%\n最高気温は13℃\n最低気温は5℃
+DESCRIPTION:天気はくもり 一時 雨\n降水確率は50%\n最高気温は14℃\n最低気温は5℃
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:くもり 一時 雨 13℃/5℃
+SUMMARY:くもり 一時 雨 14℃/5℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
