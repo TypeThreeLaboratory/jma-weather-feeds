@@ -14,10 +14,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-wakkanai-20261224
-DESCRIPTION:天気はくもり 一時 雪\n降水確率は50%\n最高気温は2℃\n最低気温は-4℃
+DESCRIPTION:天気はくもり 時々 雪 で ふぶく\n降水確率は50%\n最高気温は2℃\n最低気温は-4℃
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:くもり 一時 雪 2℃/-4℃
+SUMMARY:くもり 時々 雪 で ふぶく 2℃/-4℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

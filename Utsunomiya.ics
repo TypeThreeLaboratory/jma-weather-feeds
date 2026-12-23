@@ -6,18 +6,18 @@ X-WR-CALNAME:週間天気予報 宇都宮
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-utsunomiya-20261223
-DESCRIPTION:天気は晴れ 時々 くもり\n降水確率は10%
+DESCRIPTION:天気は晴れ 昼過ぎ から くもり 南東部 では 昼前 まで 霧\n降水確率は10%
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:晴れ 時々 くもり
+SUMMARY:晴れ 昼過ぎ から くもり 南東部 では 昼前 まで 霧
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-utsunomiya-20261224
-DESCRIPTION:天気はくもり\n降水確率は30%\n最高気温は12℃\n最低気温は2℃
+DESCRIPTION:天気は晴れ 時々 くもり 所により 明け方 まで 雨\n降水確率は30%\n最高気温は12℃\n最低気温は2℃
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:くもり 12℃/2℃
+SUMMARY:晴れ 時々 くもり 所により 明け方 まで 雨 12℃/2℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
