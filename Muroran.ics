@@ -6,18 +6,18 @@ X-WR-CALNAME:週間天気予報 室蘭
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-muroran-20261224
-DESCRIPTION:天気はくもり 明け方 一時 雪か雨 所により 昼前 まで 雷 を伴う\n降水確率は50%
+DESCRIPTION:天気はくもり 明け方 まで 雪か雨 所により 昼前 まで 雷 を伴う\n降水確率は30%
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:くもり 明け方 一時 雪か雨 所により 昼前 まで 雷 を伴う
+SUMMARY:くもり 明け方 まで 雪か雨 所により 昼前 まで 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-muroran-20261225
-DESCRIPTION:天気はくもり 後 雪\n降水確率は60%\n最高気温は1℃\n最低気温は-4℃
+DESCRIPTION:天気はくもり 夜 雪 で ふぶく\n降水確率は70%\n最高気温は1℃\n最低気温は-4℃
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:くもり 後 雪 1℃/-4℃
+SUMMARY:くもり 夜 雪 で ふぶく 1℃/-4℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
