@@ -6,7 +6,7 @@ X-WR-CALNAME:週間天気予報 秋田
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-akita-20261225
-DESCRIPTION:天気はくもり 昼過ぎ から 雪か雨 所により 夜遅く 雷 を伴う\n降水確率は80%
+DESCRIPTION:天気はくもり 昼過ぎ から 雪か雨 所により 夜遅く 雷 を伴う\n降水確率は90%
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:くもり 昼過ぎ から 雪か雨 所により 夜遅く 雷 を伴う
@@ -14,10 +14,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-akita-20261226
-DESCRIPTION:天気はくもり 時々 雪\n降水確率は80%\n最高気温は5℃\n最低気温は-4℃
+DESCRIPTION:天気は雪 で ふぶく 所により 明け方 まで 雷 を伴う\n降水確率は80%\n最高気温は5℃\n最低気温は-4℃
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:くもり 時々 雪 5℃/-4℃
+SUMMARY:雪 で ふぶく 所により 明け方 まで 雷 を伴う 5℃/-4℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

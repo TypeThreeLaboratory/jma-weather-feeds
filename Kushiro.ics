@@ -6,7 +6,7 @@ X-WR-CALNAME:週間天気予報 釧路
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-kushiro-20261225
-DESCRIPTION:天気は晴れ 後 くもり 夜 雪 で ふぶく\n降水確率は70%
+DESCRIPTION:天気は晴れ 後 くもり 夜 雪 で ふぶく\n降水確率は80%
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:晴れ 後 くもり 夜 雪 で ふぶく
@@ -14,10 +14,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-kushiro-20261226
-DESCRIPTION:天気は晴れ 一時 雪 で ふぶく\n降水確率は60%\n最高気温は-1℃\n最低気温は-11℃
+DESCRIPTION:天気は雪 で ふぶく 昼前 から くもり 後 晴れ\n降水確率は80%\n最高気温は-1℃\n最低気温は-11℃
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:晴れ 一時 雪 で ふぶく -1℃/-11℃
+SUMMARY:雪 で ふぶく 昼前 から くもり 後 晴れ -1℃/-11℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

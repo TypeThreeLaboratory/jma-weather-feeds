@@ -14,10 +14,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-tsu-20261226
-DESCRIPTION:天気はくもり 時々 晴れ\n降水確率は40%\n最高気温は11℃\n最低気温は3℃
+DESCRIPTION:天気はくもり 時々 晴れ 所により 昼前 から 雪か雨\n降水確率は40%\n最高気温は11℃\n最低気温は3℃
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:くもり 時々 晴れ 11℃/3℃
+SUMMARY:くもり 時々 晴れ 所により 昼前 から 雪か雨 11℃/3℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
