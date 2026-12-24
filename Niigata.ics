@@ -6,26 +6,26 @@ X-WR-CALNAME:週間天気予報 新潟
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-niigata-20261224
-DESCRIPTION:天気はくもり 昼過ぎ まで 時々 雨 所により 昼前 まで 雷 を伴う\n降水確率は70%
+DESCRIPTION:天気はくもり 昼過ぎ 一時 雨 所により 昼前 雷\n降水確率は50%
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:くもり 昼過ぎ まで 時々 雨 所により 昼前 まで 雷 を伴う
+SUMMARY:くもり 昼過ぎ 一時 雨 所により 昼前 雷
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-niigata-20261225
-DESCRIPTION:天気は雨 明け方 まで くもり 所により 夜 雷 を伴う\n降水確率は90%\n最高気温は10℃\n最低気温は4℃
+DESCRIPTION:天気は雨 明け方 まで くもり 所により 夜 雷 を伴う\n降水確率は90%
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:雨 明け方 まで くもり 所により 夜 雷 を伴う 10℃/4℃
+SUMMARY:雨 明け方 まで くもり 所により 夜 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-niigata-20261226
-DESCRIPTION:天気はくもり時々雪か雨\n降水確率は80%\n最高気温は8℃\n最低気温は0℃
+DESCRIPTION:天気は雪か雨\n降水確率は90%\n最高気温は9℃\n最低気温は0℃
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:くもり時々雪か雨 8℃/0℃
+SUMMARY:雪か雨 9℃/0℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -38,18 +38,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-niigata-20261228
-DESCRIPTION:天気はくもり一時雪か雨\n降水確率は70%\n最高気温は7℃\n最低気温は1℃
+DESCRIPTION:天気はくもり一時雨か雪\n降水確率は70%\n最高気温は7℃\n最低気温は1℃
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:くもり一時雪か雨 7℃/1℃
+SUMMARY:くもり一時雨か雪 7℃/1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-niigata-20261229
-DESCRIPTION:天気はくもり一時雨か雪\n降水確率は60%\n最高気温は7℃\n最低気温は2℃
+DESCRIPTION:天気はくもり一時雪か雨\n降水確率は60%\n最高気温は6℃\n最低気温は1℃
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:くもり一時雨か雪 7℃/2℃
+SUMMARY:くもり一時雪か雨 6℃/1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -58,6 +58,14 @@ DESCRIPTION:天気はくもり一時雪か雨\n降水確率は60%\n最高気温�
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:くもり一時雪か雨 6℃/1℃
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jma-weather-ical-niigata-20261231
+DESCRIPTION:天気はくもり一時雪か雨\n降水確率は60%\n最高気温は8℃\n最低気温は1℃
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:くもり一時雪か雨 8℃/1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VTIMEZONE
