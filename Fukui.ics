@@ -5,6 +5,14 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:週間天気予報 福井
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
+UID:jma-weather-ical-fukui-20270101
+DESCRIPTION:天気はくもり時々雪か雨\n降水確率は70%\n最高気温は6℃\n最低気温は1℃
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:くもり時々雪か雨 6℃/1℃
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jma-weather-ical-fukui-20261225
 DESCRIPTION:天気は雨 所により 夜 雷 を伴う\n降水確率は80%
 DTSTART;VALUE=DATE:20261225
@@ -14,47 +22,47 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-fukui-20261226
-DESCRIPTION:天気は雪 未明 雨 所により 雷 を伴う\n降水確率は80%\n最高気温は9℃\n最低気温は1℃
+DESCRIPTION:天気は雪 未明 雨 所により 雷 を伴う\n降水確率は70%
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:雪 未明 雨 所により 雷 を伴う 9℃/1℃
+SUMMARY:雪 未明 雨 所により 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-fukui-20261227
-DESCRIPTION:天気はくもり時々雪\n降水確率は80%\n最高気温は3℃\n最低気温は0℃
+DESCRIPTION:天気は雪か雨\n降水確率は80%\n最高気温は4℃\n最低気温は-1℃
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:くもり時々雪 3℃/0℃
+SUMMARY:雪か雨 4℃/-1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-fukui-20261228
-DESCRIPTION:天気はくもり一時雨か雪\n降水確率は70%\n最高気温は7℃\n最低気温は1℃
+DESCRIPTION:天気はくもり時々雨か雪\n降水確率は70%\n最高気温は8℃\n最低気温は1℃
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:くもり一時雨か雪 7℃/1℃
+SUMMARY:くもり時々雨か雪 8℃/1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-fukui-20261229
-DESCRIPTION:天気はくもり一時雨か雪\n降水確率は60%\n最高気温は6℃\n最低気温は2℃
+DESCRIPTION:天気はくもり時々雨か雪\n降水確率は80%\n最高気温は7℃\n最低気温は3℃
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:くもり一時雨か雪 6℃/2℃
+SUMMARY:くもり時々雨か雪 7℃/3℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-fukui-20261230
-DESCRIPTION:天気はくもり一時雪か雨\n降水確率は60%\n最高気温は7℃\n最低気温は2℃
+DESCRIPTION:天気はくもり時々雨か雪\n降水確率は70%\n最高気温は8℃\n最低気温は2℃
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:くもり一時雪か雨 7℃/2℃
+SUMMARY:くもり時々雨か雪 8℃/2℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-fukui-20261231
-DESCRIPTION:天気はくもり一時雨か雪\n降水確率は60%\n最高気温は8℃\n最低気温は2℃
+DESCRIPTION:天気はくもり一時雨か雪\n降水確率は50%\n最高気温は8℃\n最低気温は2℃
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:くもり一時雨か雪 8℃/2℃
