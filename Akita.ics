@@ -14,18 +14,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-akita-20261226
-DESCRIPTION:天気は雪 で ふぶく 所により 明け方 まで 雷 を伴う\n降水確率は70%
+DESCRIPTION:天気は雪 で ふぶく\n降水確率は70%
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:雪 で ふぶく 所により 明け方 まで 雷 を伴う
+SUMMARY:雪 で ふぶく
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-akita-20261227
-DESCRIPTION:天気はくもり 時々 雪\n降水確率は80%\n最高気温は1℃\n最低気温は-4℃
+DESCRIPTION:天気は雪 で ふぶく 夜 くもり\n降水確率は80%\n最高気温は1℃\n最低気温は-4℃
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:くもり 時々 雪 1℃/-4℃
+SUMMARY:雪 で ふぶく 夜 くもり 1℃/-4℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

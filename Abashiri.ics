@@ -14,18 +14,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-abashiri-20261226
-DESCRIPTION:天気は雪 で ふぶく 昼過ぎ から くもり\n降水確率は80%
+DESCRIPTION:天気は雪 で ふぶく 夜 くもり\n降水確率は60%
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:雪 で ふぶく 昼過ぎ から くもり
+SUMMARY:雪 で ふぶく 夜 くもり
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-abashiri-20261227
-DESCRIPTION:天気はくもり 時々 晴れ\n降水確率は30%\n最高気温は-6℃\n最低気温は-11℃
+DESCRIPTION:天気はくもり 時々 晴れ 所により 朝晩 雪\n降水確率は30%\n最高気温は-6℃\n最低気温は-11℃
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:くもり 時々 晴れ -6℃/-11℃
+SUMMARY:くもり 時々 晴れ 所により 朝晩 雪 -6℃/-11℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
