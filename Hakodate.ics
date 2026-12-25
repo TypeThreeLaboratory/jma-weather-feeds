@@ -13,19 +13,11 @@ SUMMARY:くもり時々雪 0℃/-6℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jma-weather-ical-hakodate-20261225
-DESCRIPTION:天気はくもり 昼過ぎ から 雪\n降水確率は80%
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:くもり 昼過ぎ から 雪
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-hakodate-20261226
-DESCRIPTION:天気は雪 で ふぶく 夕方 から くもり\n降水確率は70%
+DESCRIPTION:天気は雪 で ふぶく 夕方 から くもり 所により 明け方 まで 雷 を伴う\n降水確率は70%
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:雪 で ふぶく 夕方 から くもり
+SUMMARY:雪 で ふぶく 夕方 から くもり 所により 明け方 まで 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

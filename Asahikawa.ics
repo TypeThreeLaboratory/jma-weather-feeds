@@ -13,16 +13,8 @@ SUMMARY:くもり時々雪 -4℃/-12℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jma-weather-ical-asahikawa-20261225
-DESCRIPTION:天気は雪 昼過ぎ から 夕方 くもり\n降水確率は70%
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:雪 昼過ぎ から 夕方 くもり
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-asahikawa-20261226
-DESCRIPTION:天気は雪 で ふぶく 昼過ぎ から 時々 くもり\n降水確率は70%
+DESCRIPTION:天気は雪 で ふぶく 昼過ぎ から 時々 くもり\n降水確率は80%
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:雪 で ふぶく 昼過ぎ から 時々 くもり
