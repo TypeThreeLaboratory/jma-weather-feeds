@@ -6,58 +6,66 @@ X-WR-CALNAME:週間天気予報 釧路
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-kushiro-20270101
-DESCRIPTION:天気はくもり時々雪\n降水確率は50%\n最高気温は-1℃\n最低気温は-9℃
+DESCRIPTION:天気はくもり時々雪か雨\n降水確率は60%\n最高気温は3℃\n最低気温は-8℃
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:くもり時々雪 -1℃/-9℃
+SUMMARY:くもり時々雪か雨 3℃/-8℃
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jma-weather-ical-kushiro-20270102
+DESCRIPTION:天気は晴れ時々くもり\n降水確率は20%\n最高気温は0℃\n最低気温は-7℃
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:晴れ時々くもり 0℃/-7℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-kushiro-20261226
-DESCRIPTION:天気は雪 で ふぶく 昼前 から 晴れ\n降水確率は50%
+DESCRIPTION:天気はくもり 昼過ぎ から 晴れ 所により 夕方 まで 雪\n降水確率は20%
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:雪 で ふぶく 昼前 から 晴れ
+SUMMARY:くもり 昼過ぎ から 晴れ 所により 夕方 まで 雪
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-kushiro-20261227
-DESCRIPTION:天気は晴れ 時々 くもり\n降水確率は10%\n最高気温は-3℃\n最低気温は-13℃
+DESCRIPTION:天気は晴れ 時々 くもり\n降水確率は0%
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:晴れ 時々 くもり -3℃/-13℃
+SUMMARY:晴れ 時々 くもり
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-kushiro-20261228
-DESCRIPTION:天気はくもり時々雪\n降水確率は50%\n最高気温は-1℃\n最低気温は-11℃
+DESCRIPTION:天気はくもり 時々 雪\n降水確率は50%\n最高気温は-4℃\n最低気温は-13℃
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:くもり時々雪 -1℃/-11℃
+SUMMARY:くもり 時々 雪 -4℃/-13℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-kushiro-20261229
-DESCRIPTION:天気はくもり時々晴\n降水確率は30%\n最高気温は0℃\n最低気温は-10℃
+DESCRIPTION:天気はくもり時々晴\n降水確率は30%\n最高気温は-1℃\n最低気温は-9℃
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:くもり時々晴 0℃/-10℃
+SUMMARY:くもり時々晴 -1℃/-9℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-kushiro-20261230
-DESCRIPTION:天気はくもり時々晴\n降水確率は30%\n最高気温は-2℃\n最低気温は-12℃
+DESCRIPTION:天気はくもり時々晴\n降水確率は30%\n最高気温は-3℃\n最低気温は-12℃
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:くもり時々晴 -2℃/-12℃
+SUMMARY:くもり時々晴 -3℃/-12℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-kushiro-20261231
-DESCRIPTION:天気はくもり\n降水確率は40%\n最高気温は-2℃\n最低気温は-12℃
+DESCRIPTION:天気はくもり時々晴\n降水確率は30%\n最高気温は-2℃\n最低気温は-14℃
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:くもり -2℃/-12℃
+SUMMARY:くもり時々晴 -2℃/-14℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VTIMEZONE

@@ -6,10 +6,18 @@ X-WR-CALNAME:週間天気予報 松江
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-matsue-20270101
-DESCRIPTION:天気はくもり一時雨か雪\n降水確率は60%\n最高気温は8℃\n最低気温は1℃
+DESCRIPTION:天気はくもり時々雨か雪\n降水確率は70%\n最高気温は10℃\n最低気温は0℃
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:くもり一時雨か雪 8℃/1℃
+SUMMARY:くもり時々雨か雪 10℃/0℃
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jma-weather-ical-matsue-20270102
+DESCRIPTION:天気はくもり時々雪か雨\n降水確率は70%\n最高気温は5℃\n最低気温は0℃
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:くもり時々雪か雨 5℃/0℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -22,18 +30,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-matsue-20261227
-DESCRIPTION:天気は雪 夕方 から 時々 くもり 所により 昼前 まで 雷 を伴う\n降水確率は80%\n最高気温は4℃\n最低気温は1℃
+DESCRIPTION:天気は雪 夕方 から 時々 くもり 所により 昼前 まで 雷 を伴う\n降水確率は70%
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:雪 夕方 から 時々 くもり 所により 昼前 まで 雷 を伴う 4℃/1℃
+SUMMARY:雪 夕方 から 時々 くもり 所により 昼前 まで 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-matsue-20261228
-DESCRIPTION:天気はくもり一時雨か雪\n降水確率は60%\n最高気温は8℃\n最低気温は0℃
+DESCRIPTION:天気はくもり 時々 雨か雪\n降水確率は80%\n最高気温は8℃\n最低気温は0℃
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:くもり一時雨か雪 8℃/0℃
+SUMMARY:くもり 時々 雨か雪 8℃/0℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -46,18 +54,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-matsue-20261230
-DESCRIPTION:天気はくもり\n降水確率は40%\n最高気温は10℃\n最低気温は3℃
+DESCRIPTION:天気はくもり\n降水確率は40%\n最高気温は9℃\n最低気温は1℃
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:くもり 10℃/3℃
+SUMMARY:くもり 9℃/1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-matsue-20261231
-DESCRIPTION:天気はくもり一時雨\n降水確率は60%\n最高気温は11℃\n最低気温は3℃
+DESCRIPTION:天気はくもり一時雨\n降水確率は70%\n最高気温は10℃\n最低気温は1℃
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:くもり一時雨 11℃/3℃
+SUMMARY:くもり一時雨 10℃/1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VTIMEZONE

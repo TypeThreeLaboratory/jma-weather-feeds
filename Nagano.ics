@@ -6,15 +6,23 @@ X-WR-CALNAME:週間天気予報 長野
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-nagano-20270101
-DESCRIPTION:天気はくもり一時雪か雨\n降水確率は60%\n最高気温は4℃\n最低気温は-3℃
+DESCRIPTION:天気はくもり時々雨か雪\n降水確率は70%\n最高気温は7℃\n最低気温は-2℃
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:くもり一時雪か雨 4℃/-3℃
+SUMMARY:くもり時々雨か雪 7℃/-2℃
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jma-weather-ical-nagano-20270102
+DESCRIPTION:天気はくもり時々雪\n降水確率は70%\n最高気温は2℃\n最低気温は-3℃
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:くもり時々雪 2℃/-3℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-nagano-20261226
-DESCRIPTION:天気は雪 夜 くもり\n降水確率は60%
+DESCRIPTION:天気は雪 夜 くもり\n降水確率は50%
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:雪 夜 くもり
@@ -22,42 +30,42 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-nagano-20261227
-DESCRIPTION:天気はくもり 昼前 一時 雪\n降水確率は50%\n最高気温は2℃\n最低気温は-5℃
+DESCRIPTION:天気はくもり 昼前 一時 雪\n降水確率は50%
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:くもり 昼前 一時 雪 2℃/-5℃
+SUMMARY:くもり 昼前 一時 雪
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-nagano-20261228
-DESCRIPTION:天気はくもり\n降水確率は40%\n最高気温は4℃\n最低気温は-3℃
+DESCRIPTION:天気はくもり 一時 雪\n降水確率は60%\n最高気温は5℃\n最低気温は-3℃
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:くもり 4℃/-3℃
+SUMMARY:くもり 一時 雪 5℃/-3℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-nagano-20261229
-DESCRIPTION:天気はくもり一時雪か雨\n降水確率は60%\n最高気温は5℃\n最低気温は-1℃
+DESCRIPTION:天気はくもり時々雪か雨\n降水確率は70%\n最高気温は4℃\n最低気温は-1℃
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:くもり一時雪か雨 5℃/-1℃
+SUMMARY:くもり時々雪か雨 4℃/-1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-nagano-20261230
-DESCRIPTION:天気はくもり一時雪か雨\n降水確率は50%\n最高気温は4℃\n最低気温は-2℃
+DESCRIPTION:天気はくもり時々雪\n降水確率は70%\n最高気温は3℃\n最低気温は-3℃
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:くもり一時雪か雨 4℃/-2℃
+SUMMARY:くもり時々雪 3℃/-3℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-nagano-20261231
-DESCRIPTION:天気はくもり一時雪か雨\n降水確率は50%\n最高気温は5℃\n最低気温は-3℃
+DESCRIPTION:天気はくもり\n降水確率は40%\n最高気温は5℃\n最低気温は-4℃
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:くもり一時雪か雨 5℃/-3℃
+SUMMARY:くもり 5℃/-4℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VTIMEZONE
