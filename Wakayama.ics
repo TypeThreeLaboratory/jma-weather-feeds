@@ -21,27 +21,19 @@ SUMMARY:くもり 7℃/2℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jma-weather-ical-wakayama-20261226
-DESCRIPTION:天気は雪か雨 夜遅く くもり 所により 雷 を伴う\n降水確率は50%
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:雪か雨 夜遅く くもり 所により 雷 を伴う
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-wakayama-20261227
-DESCRIPTION:天気はくもり 昼前 から 時々 晴れ 所により 明け方 まで 雪 で 雷を伴う\n降水確率は20%
+DESCRIPTION:天気はくもり 時々 晴れ 紀北 では 朝 まで 雪\n降水確率は20%
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:くもり 昼前 から 時々 晴れ 所により 明け方 まで 雪 で 雷を伴う
+SUMMARY:くもり 時々 晴れ 紀北 では 朝 まで 雪
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-wakayama-20261228
-DESCRIPTION:天気はくもり 時々 晴れ\n降水確率は20%\n最高気温は11℃\n最低気温は1℃
+DESCRIPTION:天気は晴れ 夕方 から くもり 紀北 では 夜遅く 雪か雨\n降水確率は20%\n最高気温は11℃\n最低気温は1℃
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:くもり 時々 晴れ 11℃/1℃
+SUMMARY:晴れ 夕方 から くもり 紀北 では 夜遅く 雪か雨 11℃/1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

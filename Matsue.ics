@@ -21,27 +21,19 @@ SUMMARY:くもり時々雪か雨 5℃/0℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jma-weather-ical-matsue-20261226
-DESCRIPTION:天気は雪 所により 雷 を伴う\n降水確率は70%
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:雪 所により 雷 を伴う
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-matsue-20261227
-DESCRIPTION:天気は雪 夕方 から 時々 くもり 所により 昼前 まで 雷 を伴う\n降水確率は70%
+DESCRIPTION:天気は雪 昼過ぎ から 時々 くもり 所により 昼前 まで 雷 を伴う\n降水確率は70%
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:雪 夕方 から 時々 くもり 所により 昼前 まで 雷 を伴う
+SUMMARY:雪 昼過ぎ から 時々 くもり 所により 昼前 まで 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-matsue-20261228
-DESCRIPTION:天気はくもり 時々 雨か雪\n降水確率は80%\n最高気温は8℃\n最低気温は0℃
+DESCRIPTION:天気は雨か雪 所により 雷 を伴う\n降水確率は80%\n最高気温は8℃\n最低気温は0℃
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:くもり 時々 雨か雪 8℃/0℃
+SUMMARY:雨か雪 所により 雷 を伴う 8℃/0℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

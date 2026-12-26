@@ -21,27 +21,19 @@ SUMMARY:くもり時々雪 -1℃/-6℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jma-weather-ical-sapporo-20261226
-DESCRIPTION:天気は雪 で ふぶく 夜遅く くもり\n降水確率は30%
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:雪 で ふぶく 夜遅く くもり
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-sapporo-20261227
-DESCRIPTION:天気はくもり 時々 晴れ 朝 一時 雪\n降水確率は40%
+DESCRIPTION:天気はくもり 後 晴れ 朝 一時 雪\n降水確率は40%
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:くもり 時々 晴れ 朝 一時 雪
+SUMMARY:くもり 後 晴れ 朝 一時 雪
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-sapporo-20261228
-DESCRIPTION:天気はくもり 時々 雪\n降水確率は40%\n最高気温は-2℃\n最低気温は-9℃
+DESCRIPTION:天気はくもり 時々 雪 で ふぶく\n降水確率は50%\n最高気温は-2℃\n最低気温は-9℃
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:くもり 時々 雪 -2℃/-9℃
+SUMMARY:くもり 時々 雪 で ふぶく -2℃/-9℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

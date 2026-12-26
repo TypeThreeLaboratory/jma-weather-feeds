@@ -21,27 +21,19 @@ SUMMARY:くもり一時雪か雨 6℃/2℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jma-weather-ical-matsuyama-20261226
-DESCRIPTION:天気はくもり 夜 雪か雨 所により 雷 を伴う\n降水確率は50%
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:くもり 夜 雪か雨 所により 雷 を伴う
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-matsuyama-20261227
-DESCRIPTION:天気は雪 昼過ぎ から くもり 所により 夕方 まで 雷 を伴う\n降水確率は50%
+DESCRIPTION:天気はくもり 明け方 まで 雪 所により 昼前 まで 雷 を伴う\n降水確率は30%
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:雪 昼過ぎ から くもり 所により 夕方 まで 雷 を伴う
+SUMMARY:くもり 明け方 まで 雪 所により 昼前 まで 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-matsuyama-20261228
-DESCRIPTION:天気はくもり\n降水確率は40%\n最高気温は10℃\n最低気温は2℃
+DESCRIPTION:天気はくもり 夜 雨\n降水確率は60%\n最高気温は10℃\n最低気温は2℃
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:くもり 10℃/2℃
+SUMMARY:くもり 夜 雨 10℃/2℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

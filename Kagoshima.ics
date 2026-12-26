@@ -21,16 +21,8 @@ SUMMARY:くもり 10℃/2℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jma-weather-ical-kagoshima-20261226
-DESCRIPTION:天気はくもり 夜遅く 雪\n降水確率は50%
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:くもり 夜遅く 雪
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-kagoshima-20261227
-DESCRIPTION:天気は雪 昼前 から くもり 所により 雷 を伴う\n降水確率は60%
+DESCRIPTION:天気は雪 昼前 から くもり 所により 雷 を伴う\n降水確率は50%
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:雪 昼前 から くもり 所により 雷 を伴う
@@ -38,10 +30,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-kagoshima-20261228
-DESCRIPTION:天気はくもり\n降水確率は40%\n最高気温は13℃\n最低気温は5℃
+DESCRIPTION:天気はくもり 昼前 から 時々 晴れ 所により 昼前 まで 雨か雪\n降水確率は40%\n最高気温は13℃\n最低気温は5℃
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:くもり 13℃/5℃
+SUMMARY:くもり 昼前 から 時々 晴れ 所により 昼前 まで 雨か雪 13℃/5℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

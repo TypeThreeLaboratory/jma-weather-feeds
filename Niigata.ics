@@ -21,27 +21,19 @@ SUMMARY:くもり時々雪 4℃/0℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jma-weather-ical-niigata-20261226
-DESCRIPTION:天気は雪 所により 雷 を伴う\n降水確率は60%
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:雪 所により 雷 を伴う
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-niigata-20261227
-DESCRIPTION:天気は雪 昼過ぎ から 夜のはじめ頃 くもり 所により 雷 を伴う\n降水確率は50%
+DESCRIPTION:天気はくもり 朝晩 雪 所により 雷 を伴う\n降水確率は50%
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:雪 昼過ぎ から 夜のはじめ頃 くもり 所により 雷 を伴う
+SUMMARY:くもり 朝晩 雪 所により 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-niigata-20261228
-DESCRIPTION:天気はくもり 時々 雨か雪\n降水確率は80%\n最高気温は8℃\n最低気温は1℃
+DESCRIPTION:天気は雪か雨 昼前 まで 時々 くもり 所により 雷 を伴う\n降水確率は90%\n最高気温は8℃\n最低気温は1℃
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:くもり 時々 雨か雪 8℃/1℃
+SUMMARY:雪か雨 昼前 まで 時々 くもり 所により 雷 を伴う 8℃/1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
