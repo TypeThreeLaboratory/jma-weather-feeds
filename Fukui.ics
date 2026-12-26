@@ -22,7 +22,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-fukui-20261226
-DESCRIPTION:天気は雪 夜 くもり 所により 雷 を伴う\n降水確率は70%
+DESCRIPTION:天気は雪 夜 くもり 所により 雷 を伴う\n降水確率は40%
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:雪 夜 くもり 所により 雷 を伴う
@@ -38,10 +38,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-fukui-20261228
-DESCRIPTION:天気はくもり 時々 雨か雪\n降水確率は70%\n最高気温は8℃\n最低気温は2℃
+DESCRIPTION:天気はくもり 時々 雨か雪\n降水確率は70%\n最高気温は8℃\n最低気温は0℃
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:くもり 時々 雨か雪 8℃/2℃
+SUMMARY:くもり 時々 雨か雪 8℃/0℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

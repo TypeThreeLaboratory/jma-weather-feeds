@@ -22,10 +22,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-takamatsu-20261226
-DESCRIPTION:天気はくもり 時々 晴れ 所により 昼過ぎ から 雪か雨 で 雷を伴う\n降水確率は30%
+DESCRIPTION:天気はくもり 所により 雪か雨 で 雷を伴う\n降水確率は30%
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:くもり 時々 晴れ 所により 昼過ぎ から 雪か雨 で 雷を伴う
+SUMMARY:くもり 所により 雪か雨 で 雷を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -38,10 +38,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-takamatsu-20261228
-DESCRIPTION:天気はくもり 時々 晴れ\n降水確率は30%\n最高気温は10℃\n最低気温は0℃
+DESCRIPTION:天気はくもり\n降水確率は30%\n最高気温は10℃\n最低気温は0℃
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:くもり 時々 晴れ 10℃/0℃
+SUMMARY:くもり 10℃/0℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

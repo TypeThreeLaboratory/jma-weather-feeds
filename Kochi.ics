@@ -22,18 +22,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-kochi-20261226
-DESCRIPTION:天気はくもり 時々 晴れ 所により 夕方 から 雪\n降水確率は30%
+DESCRIPTION:天気はくもり 夜のはじめ頃 晴れ 所により 雪\n降水確率は30%
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:くもり 時々 晴れ 所により 夕方 から 雪
+SUMMARY:くもり 夜のはじめ頃 晴れ 所により 雪
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-kochi-20261227
-DESCRIPTION:天気はくもり 時々 晴れ 所により 昼前 まで 雪\n降水確率は10%
+DESCRIPTION:天気は晴れ 時々 くもり 所により 昼前 まで 雪\n降水確率は10%
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:くもり 時々 晴れ 所により 昼前 まで 雪
+SUMMARY:晴れ 時々 くもり 所により 昼前 まで 雪
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -22,7 +22,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-nagasaki-20261226
-DESCRIPTION:天気は雪 時々 くもり 所により 夜 雷 を伴う\n降水確率は40%
+DESCRIPTION:天気は雪 時々 くもり 所により 夜 雷 を伴う\n降水確率は50%
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:雪 時々 くもり 所により 夜 雷 を伴う
@@ -30,7 +30,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-nagasaki-20261227
-DESCRIPTION:天気はくもり 昼前 まで 時々 雪 所により 雷 を伴う\n降水確率は40%
+DESCRIPTION:天気はくもり 昼前 まで 時々 雪 所により 雷 を伴う\n降水確率は50%
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:くもり 昼前 まで 時々 雪 所により 雷 を伴う
@@ -38,10 +38,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-nagasaki-20261228
-DESCRIPTION:天気はくもり 一時 雨\n降水確率は50%\n最高気温は12℃\n最低気温は4℃
+DESCRIPTION:天気はくもり 一時 雨\n降水確率は50%\n最高気温は11℃\n最低気温は5℃
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:くもり 一時 雨 12℃/4℃
+SUMMARY:くもり 一時 雨 11℃/5℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
