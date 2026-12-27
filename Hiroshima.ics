@@ -29,19 +29,11 @@ SUMMARY:くもり時々晴 7℃/0℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jma-weather-ical-hiroshima-20261227
-DESCRIPTION:天気はくもり 夕方 晴れ 山地 では 昼過ぎ 雪\n降水確率は20%
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:くもり 夕方 晴れ 山地 では 昼過ぎ 雪
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-hiroshima-20261228
-DESCRIPTION:天気はくもり 所により 明け方 から 夜のはじめ頃 雪か雨\n降水確率は30%
+DESCRIPTION:天気はくもり 夕方 一時 雨 広島・呉 では 朝 まで 雪\n降水確率は50%
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:くもり 所により 明け方 から 夜のはじめ頃 雪か雨
+SUMMARY:くもり 夕方 一時 雨 広島・呉 では 朝 まで 雪
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

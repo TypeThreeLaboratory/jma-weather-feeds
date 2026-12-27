@@ -22,34 +22,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-niigata-20270103
-DESCRIPTION:天気はくもり時々雪か雨\n降水確率は60%\n最高気温は5℃\n最低気温は1℃
+DESCRIPTION:天気はくもり時々雪\n降水確率は70%\n最高気温は5℃\n最低気温は1℃
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:くもり時々雪か雨 5℃/1℃
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jma-weather-ical-niigata-20261227
-DESCRIPTION:天気はくもり 夜遅く 雪 所により 雷 を伴う\n降水確率は50%
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:くもり 夜遅く 雪 所により 雷 を伴う
+SUMMARY:くもり時々雪 5℃/1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-niigata-20261228
-DESCRIPTION:天気は雪か雨 昼前 まで 時々 くもり 所により 雷 を伴う\n降水確率は90%
+DESCRIPTION:天気は雨か雪 昼前 まで 時々 くもり 所により 雷 を伴う\n降水確率は90%
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:雪か雨 昼前 まで 時々 くもり 所により 雷 を伴う
+SUMMARY:雨か雪 昼前 まで 時々 くもり 所により 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-niigata-20261229
-DESCRIPTION:天気は雪か雨\n降水確率は90%\n最高気温は6℃\n最低気温は1℃
+DESCRIPTION:天気は雪か雨\n降水確率は90%\n最高気温は5℃\n最低気温は0℃
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:雪か雨 6℃/1℃
+SUMMARY:雪か雨 5℃/0℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

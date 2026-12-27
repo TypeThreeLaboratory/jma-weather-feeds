@@ -29,14 +29,6 @@ SUMMARY:くもり一時雨か雪 7℃/3℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jma-weather-ical-fukuoka-20261227
-DESCRIPTION:天気はくもり 夕方 まで 時々 雪 所により 夜遅く 雷\n降水確率は30%
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:くもり 夕方 まで 時々 雪 所により 夜遅く 雷
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-fukuoka-20261228
 DESCRIPTION:天気は雨 昼前 から 時々 くもり 所により 雷 を伴う\n降水確率は60%
 DTSTART;VALUE=DATE:20261228
