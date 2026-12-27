@@ -30,7 +30,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-gifu-20261228
-DESCRIPTION:天気は晴れ 昼前 から くもり 山地 では 昼過ぎ から 雪 で 雷を伴う\n降水確率は30%
+DESCRIPTION:天気は晴れ 昼前 から くもり 山地 では 昼過ぎ から 雪 で 雷を伴う\n降水確率は40%
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:晴れ 昼前 から くもり 山地 では 昼過ぎ から 雪 で 雷を伴う
@@ -38,10 +38,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-gifu-20261229
-DESCRIPTION:天気はくもり 一時 雪か雨\n降水確率は80%\n最高気温は9℃\n最低気温は2℃
+DESCRIPTION:天気はくもり 時々 雪か雨 所により 雷 を伴う\n降水確率は80%\n最高気温は9℃\n最低気温は2℃
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:くもり 一時 雪か雨 9℃/2℃
+SUMMARY:くもり 時々 雪か雨 所により 雷 を伴う 9℃/2℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
