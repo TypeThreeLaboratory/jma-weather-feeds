@@ -37,19 +37,11 @@ SUMMARY:くもり時々晴 -2℃/-6℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jma-weather-ical-muroran-20261228
-DESCRIPTION:天気はくもり 所により 雪 で 雷を伴う\n降水確率は30%
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:くもり 所により 雪 で 雷を伴う
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-muroran-20261229
-DESCRIPTION:天気はくもり 昼前 晴れ 所により 雪\n降水確率は30%
+DESCRIPTION:天気はくもり 明け方 から 朝 晴れ 所により 昼過ぎ から 雪\n降水確率は20%
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:くもり 昼前 晴れ 所により 雪
+SUMMARY:くもり 明け方 から 朝 晴れ 所により 昼過ぎ から 雪
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -37,19 +37,11 @@ SUMMARY:くもり一時雪 1℃/-3℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jma-weather-ical-akita-20261228
-DESCRIPTION:天気は雪か雨 所により 夜のはじめ頃 まで 雷 を伴う\n降水確率は90%
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:雪か雨 所により 夜のはじめ頃 まで 雷 を伴う
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-akita-20261229
-DESCRIPTION:天気はくもり 朝晩 雪 で ふぶく\n降水確率は50%
+DESCRIPTION:天気はくもり 昼過ぎ から 雪 で ふぶく 所により 夜遅く 雷 を伴う\n降水確率は60%
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:くもり 朝晩 雪 で ふぶく
+SUMMARY:くもり 昼過ぎ から 雪 で ふぶく 所により 夜遅く 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
