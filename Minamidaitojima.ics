@@ -53,19 +53,11 @@ SUMMARY:くもり一時雨 21℃/16℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jma-weather-ical-minamidaitojima-20261230
-DESCRIPTION:天気はくもり 時々 雨\n降水確率は60%
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:くもり 時々 雨
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-minamidaitojima-20261231
-DESCRIPTION:天気はくもり 昼前 まで 時々 雨 所により 夕方 まで 雷 を伴う\n降水確率は60%
+DESCRIPTION:天気は雨 昼前 から くもり 所により 昼前 まで 雷 を伴う\n降水確率は60%
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:くもり 昼前 まで 時々 雨 所により 夕方 まで 雷 を伴う
+SUMMARY:雨 昼前 から くもり 所により 昼前 まで 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VTIMEZONE
