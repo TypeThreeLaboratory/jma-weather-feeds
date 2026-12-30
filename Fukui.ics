@@ -6,10 +6,10 @@ X-WR-CALNAME:週間天気予報 福井
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-fukui-20270101
-DESCRIPTION:天気は雨 後 雪\n降水確率は90%\n最高気温は8℃\n最低気温は0℃
+DESCRIPTION:天気は雨 昼過ぎ から 雪 所により 明け方 から 雷 を伴う\n降水確率は90%\n最高気温は8℃\n最低気温は0℃
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:雨 後 雪 8℃/0℃
+SUMMARY:雨 昼過ぎ から 雪 所により 明け方 から 雷 を伴う 8℃/0℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

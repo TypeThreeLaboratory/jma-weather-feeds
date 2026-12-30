@@ -6,10 +6,10 @@ X-WR-CALNAME:週間天気予報 室蘭
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-muroran-20270101
-DESCRIPTION:天気は雪 で ふぶく 後 くもり\n降水確率は80%\n最高気温は4℃\n最低気温は-7℃
+DESCRIPTION:天気はくもり 時々 雪 で ふぶく\n降水確率は80%\n最高気温は4℃\n最低気温は-7℃
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:雪 で ふぶく 後 くもり 4℃/-7℃
+SUMMARY:くもり 時々 雪 で ふぶく 4℃/-7℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

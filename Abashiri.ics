@@ -6,10 +6,10 @@ X-WR-CALNAME:週間天気予報 網走
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-abashiri-20270101
-DESCRIPTION:天気は雪か雨 後 くもり\n降水確率は60%\n最高気温は3℃\n最低気温は-7℃
+DESCRIPTION:天気はくもり 明け方 まで 雪か雨\n降水確率は70%\n最高気温は3℃\n最低気温は-7℃
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:雪か雨 後 くもり 3℃/-7℃
+SUMMARY:くもり 明け方 まで 雪か雨 3℃/-7℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -54,10 +54,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-abashiri-20261231
-DESCRIPTION:天気はくもり 夜遅く 雪 で ふぶく\n降水確率は40%
+DESCRIPTION:天気はくもり 夜 雪 で ふぶく\n降水確率は50%
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:くもり 夜遅く 雪 で ふぶく
+SUMMARY:くもり 夜 雪 で ふぶく
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VTIMEZONE

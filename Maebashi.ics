@@ -6,10 +6,10 @@ X-WR-CALNAME:週間天気予報 前橋
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-maebashi-20270101
-DESCRIPTION:天気は晴れ 一時 雨\n降水確率は50%\n最高気温は13℃\n最低気温は-1℃
+DESCRIPTION:天気は晴れ 時々 くもり 未明 雨 山地 では 昼過ぎ から 夜のはじめ頃 雪\n降水確率は50%\n最高気温は13℃\n最低気温は-1℃
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:晴れ 一時 雨 13℃/-1℃
+SUMMARY:晴れ 時々 くもり 未明 雨 山地 では 昼過ぎ から 夜のはじめ頃 雪 13℃/-1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -54,10 +54,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-maebashi-20261231
-DESCRIPTION:天気はくもり 時々 晴れ 夜 雨\n降水確率は70%
+DESCRIPTION:天気はくもり 夜 雨\n降水確率は70%
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:くもり 時々 晴れ 夜 雨
+SUMMARY:くもり 夜 雨
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VTIMEZONE
