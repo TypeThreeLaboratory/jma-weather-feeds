@@ -6,18 +6,18 @@ X-WR-CALNAME:週間天気予報 前橋
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-maebashi-20270101
-DESCRIPTION:天気は晴れ 時々 くもり 未明 雨 山地 では 昼過ぎ から 夜のはじめ頃 雪\n降水確率は50%\n最高気温は13℃\n最低気温は-1℃
+DESCRIPTION:天気は晴れ 時々 くもり 未明 雨 山地 では 昼過ぎ から 夜のはじめ頃 雪\n降水確率は50%
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:晴れ 時々 くもり 未明 雨 山地 では 昼過ぎ から 夜のはじめ頃 雪 13℃/-1℃
+SUMMARY:晴れ 時々 くもり 未明 雨 山地 では 昼過ぎ から 夜のはじめ頃 雪
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-maebashi-20270102
-DESCRIPTION:天気は晴れ時々くもり\n降水確率は20%\n最高気温は9℃\n最低気温は-3℃
+DESCRIPTION:天気は晴れ 時々 くもり\n降水確率は20%\n最高気温は9℃\n最低気温は-1℃
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:晴れ時々くもり 9℃/-3℃
+SUMMARY:晴れ 時々 くもり 9℃/-1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -30,18 +30,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-maebashi-20270104
-DESCRIPTION:天気は晴れ時々くもり\n降水確率は20%\n最高気温は9℃\n最低気温は-2℃
+DESCRIPTION:天気は晴れ時々くもり\n降水確率は20%\n最高気温は9℃\n最低気温は-1℃
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:晴れ時々くもり 9℃/-2℃
+SUMMARY:晴れ時々くもり 9℃/-1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-maebashi-20270105
-DESCRIPTION:天気は晴れ時々くもり\n降水確率は20%\n最高気温は10℃\n最低気温は0℃
+DESCRIPTION:天気は晴れ時々くもり\n降水確率は20%\n最高気温は10℃\n最低気温は1℃
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:晴れ時々くもり 10℃/0℃
+SUMMARY:晴れ時々くもり 10℃/1℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -50,6 +50,14 @@ DESCRIPTION:天気は晴れ時々くもり\n降水確率は20%\n最高気温は9
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:晴れ時々くもり 9℃/0℃
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jma-weather-ical-maebashi-20270107
+DESCRIPTION:天気はくもり時々晴\n降水確率は30%\n最高気温は8℃\n最低気温は0℃
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:くもり時々晴 8℃/0℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
