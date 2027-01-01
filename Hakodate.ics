@@ -5,14 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:週間天気予報 函館
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:jma-weather-ical-hakodate-20270101
-DESCRIPTION:天気は雪 で ふぶく 所により 雷 を伴う\n降水確率は60%
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:雪 で ふぶく 所により 雷 を伴う
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jma-weather-ical-hakodate-20270102
 DESCRIPTION:天気は雪 で ふぶく 所により 昼前 まで 雷 を伴う\n降水確率は50%
 DTSTART;VALUE=DATE:20270102
@@ -22,10 +14,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-hakodate-20270103
-DESCRIPTION:天気はくもり 一時 雪 で ふぶく\n降水確率は80%\n最高気温は-5℃\n最低気温は-7℃
+DESCRIPTION:天気は雪 で ふぶく 昼過ぎ から くもり\n降水確率は80%\n最高気温は-5℃\n最低気温は-7℃
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:くもり 一時 雪 で ふぶく -5℃/-7℃
+SUMMARY:雪 で ふぶく 昼過ぎ から くもり -5℃/-7℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
