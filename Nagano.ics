@@ -6,31 +6,31 @@ X-WR-CALNAME:週間天気予報 長野
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-nagano-20270101
-DESCRIPTION:天気は雪 所により 昼前 から 雷 を伴う\n降水確率は70%
+DESCRIPTION:天気は雪 所により 雷 を伴う\n降水確率は50%
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:雪 所により 昼前 から 雷 を伴う
+SUMMARY:雪 所により 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-nagano-20270102
-DESCRIPTION:天気は雪 所により 雷 を伴う\n降水確率は90%\n最高気温は3℃\n最低気温は-5℃
+DESCRIPTION:天気は雪 所により 雷 を伴う\n降水確率は70%
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:雪 所により 雷 を伴う 3℃/-5℃
+SUMMARY:雪 所により 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-nagano-20270103
-DESCRIPTION:天気はくもり時々雪\n降水確率は70%\n最高気温は0℃\n最低気温は-4℃
+DESCRIPTION:天気はくもり 時々 雪\n降水確率は80%\n最高気温は0℃\n最低気温は-7℃
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:くもり時々雪 0℃/-4℃
+SUMMARY:くもり 時々 雪 0℃/-7℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-nagano-20270104
-DESCRIPTION:天気はくもり一時雪\n降水確率は60%\n最高気温は3℃\n最低気温は-4℃
+DESCRIPTION:天気はくもり一時雪\n降水確率は50%\n最高気温は3℃\n最低気温は-4℃
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:くもり一時雪 3℃/-4℃
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-nagano-20270105
-DESCRIPTION:天気はくもり一時雪\n降水確率は60%\n最高気温は3℃\n最低気温は-3℃
+DESCRIPTION:天気はくもり一時雪\n降水確率は70%\n最高気温は3℃\n最低気温は-3℃
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:くもり一時雪 3℃/-3℃
@@ -46,18 +46,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-nagano-20270106
-DESCRIPTION:天気はくもり一時雪\n降水確率は60%\n最高気温は4℃\n最低気温は-3℃
+DESCRIPTION:天気はくもり一時雪\n降水確率は60%\n最高気温は2℃\n最低気温は-3℃
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:くもり一時雪 4℃/-3℃
+SUMMARY:くもり一時雪 2℃/-3℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-nagano-20270107
-DESCRIPTION:天気はくもり一時雪\n降水確率は60%\n最高気温は2℃\n最低気温は-3℃
+DESCRIPTION:天気はくもり一時雪\n降水確率は60%\n最高気温は2℃\n最低気温は-4℃
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:くもり一時雪 2℃/-3℃
+SUMMARY:くもり一時雪 2℃/-4℃
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jma-weather-ical-nagano-20270108
+DESCRIPTION:天気はくもり\n降水確率は40%\n最高気温は3℃\n最低気温は-5℃
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:くもり 3℃/-5℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VTIMEZONE
