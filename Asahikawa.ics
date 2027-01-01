@@ -6,10 +6,10 @@ X-WR-CALNAME:週間天気予報 旭川
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-asahikawa-20270101
-DESCRIPTION:天気は雪 で ふぶく 昼過ぎ まで 時々 くもり\n降水確率は60%
+DESCRIPTION:天気は雪 で ふぶく 時々 くもり\n降水確率は60%
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:雪 で ふぶく 昼過ぎ まで 時々 くもり
+SUMMARY:雪 で ふぶく 時々 くもり
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

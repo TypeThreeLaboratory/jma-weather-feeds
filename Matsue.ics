@@ -6,7 +6,7 @@ X-WR-CALNAME:週間天気予報 松江
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-matsue-20270101
-DESCRIPTION:天気は雪 明け方 まで 雨 所により 夕方 まで 雷 を伴う\n降水確率は70%
+DESCRIPTION:天気は雪 明け方 まで 雨 所により 夕方 まで 雷 を伴う\n降水確率は80%
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:雪 明け方 まで 雨 所により 夕方 まで 雷 を伴う
@@ -14,10 +14,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-matsue-20270102
-DESCRIPTION:天気はくもり 時々 雪\n降水確率は70%\n最高気温は5℃\n最低気温は0℃
+DESCRIPTION:天気は雪 時々 くもり 所により 朝 から 雷 を伴う\n降水確率は80%\n最高気温は5℃\n最低気温は0℃
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:くもり 時々 雪 5℃/0℃
+SUMMARY:雪 時々 くもり 所により 朝 から 雷 を伴う 5℃/0℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

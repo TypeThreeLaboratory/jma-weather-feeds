@@ -6,7 +6,7 @@ X-WR-CALNAME:週間天気予報 札幌
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-sapporo-20270101
-DESCRIPTION:天気は雪 で ふぶく\n降水確率は70%
+DESCRIPTION:天気は雪 で ふぶく\n降水確率は60%
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:雪 で ふぶく
@@ -14,10 +14,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-sapporo-20270102
-DESCRIPTION:天気は雪 で ふぶく\n降水確率は90%\n最高気温は-2℃\n最低気温は-8℃
+DESCRIPTION:天気は雪 で ふぶく 時々 くもり\n降水確率は90%\n最高気温は-2℃\n最低気温は-8℃
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:雪 で ふぶく -2℃/-8℃
+SUMMARY:雪 で ふぶく 時々 くもり -2℃/-8℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

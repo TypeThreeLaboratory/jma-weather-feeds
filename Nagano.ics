@@ -6,18 +6,18 @@ X-WR-CALNAME:週間天気予報 長野
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-nagano-20270101
-DESCRIPTION:天気は雪 明け方 まで くもり 所により 昼前 から 雷 を伴う\n降水確率は70%
+DESCRIPTION:天気は雪 所により 昼前 から 雷 を伴う\n降水確率は70%
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:雪 明け方 まで くもり 所により 昼前 から 雷 を伴う
+SUMMARY:雪 所により 昼前 から 雷 を伴う
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-nagano-20270102
-DESCRIPTION:天気は雪\n降水確率は90%\n最高気温は3℃\n最低気温は-5℃
+DESCRIPTION:天気は雪 所により 雷 を伴う\n降水確率は90%\n最高気温は3℃\n最低気温は-5℃
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:雪 3℃/-5℃
+SUMMARY:雪 所により 雷 を伴う 3℃/-5℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
