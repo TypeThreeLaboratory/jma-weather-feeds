@@ -6,26 +6,26 @@ X-WR-CALNAME:週間天気予報 札幌
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:jma-weather-ical-sapporo-20270102
-DESCRIPTION:天気はくもり 時々 雪 で ふぶく 所により 昼前 まで 雷 を伴う\n降水確率は40%
+DESCRIPTION:天気は晴れ 時々 雪 で ふぶく\n降水確率は40%
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:くもり 時々 雪 で ふぶく 所により 昼前 まで 雷 を伴う
+SUMMARY:晴れ 時々 雪 で ふぶく
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-sapporo-20270103
-DESCRIPTION:天気は雪 朝晩 くもり\n降水確率は90%\n最高気温は-2℃\n最低気温は-6℃
+DESCRIPTION:天気は雪 朝晩 くもり\n降水確率は40%
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:雪 朝晩 くもり -2℃/-6℃
+SUMMARY:雪 朝晩 くもり
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-sapporo-20270104
-DESCRIPTION:天気はくもり時々雪\n降水確率は70%\n最高気温は-2℃\n最低気温は-7℃
+DESCRIPTION:天気はくもり 時々 雪\n降水確率は70%\n最高気温は-2℃\n最低気温は-9℃
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:くもり時々雪 -2℃/-7℃
+SUMMARY:くもり 時々 雪 -2℃/-9℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -38,15 +38,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-sapporo-20270106
-DESCRIPTION:天気はくもり一時雪\n降水確率は60%\n最高気温は-2℃\n最低気温は-8℃
+DESCRIPTION:天気はくもり一時雪\n降水確率は60%\n最高気温は-3℃\n最低気温は-8℃
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:くもり一時雪 -2℃/-8℃
+SUMMARY:くもり一時雪 -3℃/-8℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-sapporo-20270107
-DESCRIPTION:天気はくもり一時雪\n降水確率は50%\n最高気温は-2℃\n最低気温は-9℃
+DESCRIPTION:天気はくもり一時雪\n降水確率は40%\n最高気温は-2℃\n最低気温は-9℃
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:くもり一時雪 -2℃/-9℃
@@ -54,10 +54,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jma-weather-ical-sapporo-20270108
-DESCRIPTION:天気はくもり一時雪\n降水確率は60%\n最高気温は0℃\n最低気温は-7℃
+DESCRIPTION:天気はくもり一時雪\n降水確率は50%\n最高気温は0℃\n最低気温は-8℃
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:くもり一時雪 0℃/-7℃
+SUMMARY:くもり一時雪 0℃/-8℃
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jma-weather-ical-sapporo-20270109
+DESCRIPTION:天気はくもり一時雪\n降水確率は50%\n最高気温は0℃\n最低気温は-5℃
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:くもり一時雪 0℃/-5℃
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VTIMEZONE
